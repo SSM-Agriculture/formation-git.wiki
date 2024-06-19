@@ -4,7 +4,7 @@ Cette page présente quelques ressources complémentaires à la formation.
 [Tutoriel_configuration_connexion_cerise_gitlab.pdf](https://github.com/user-attachments/files/15873300/Tutoriel_configuration_connexion_cerise_gitlab.pdf)  
 Ne pas tenir compte du pré-requis et suivre les étapes à partir de l'étape 0.
 
-- Version pdf du support de formation (juin 2024) : 
+- **Version pdf du support de formation** (juin 2024) : 
 [Formation Git et Gitlab.pdf](https://github.com/user-attachments/files/15900398/Formation.Git.et.Gitlab.pdf)
 
 - **Corrigé des exercices à télécharger** : 
