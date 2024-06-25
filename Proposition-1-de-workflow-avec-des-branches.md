@@ -78,7 +78,7 @@ Par exemple, ici on a modifié le contenu du programme R 02_Traitements_identifi
 
 ![image](https://github.com/SSM-Agriculture/formation-git/assets/13397519/0338bd95-ba6f-4617-9e4e-8d7cfbec46d5)
 
-Renseigner la page relative à la merge request (au minimum lui donner un titre)
+Renseigner la page relative à la merge request (au minimum lui donner un titre) + d'infos sur comment remplir cette page [sur cette slide](https://ssm-agriculture.github.io/formation-git/#/fusionner-deux-branches-avec-gitlab-23)
 
 ![image](https://github.com/SSM-Agriculture/formation-git/assets/13397519/bda84bc7-8a22-4d5d-bfe1-f605e1b3efd2)
 
