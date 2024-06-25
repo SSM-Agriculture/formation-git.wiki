@@ -14,7 +14,7 @@ Travail collectif à 5 personnes sur 2 bureaux différents (BSSAF et BMS)
 
 Les dépôts locaux et distants contiennent 6 branches (1 branche principale + 1 branche par développeur).
 
-Lorsqu’un des agent/développeur veut travailler sur le projet, il doit (résumé) :
+Lorsqu’un des agent/développeur veut travailler sur le projet, il doit (résumé - voir + de détails en dessous de cette page) :
 
 1.	Ouvrir le projet R (.Rproj)
 2.	Par sécurité, se positionner sur la branche master (rappel sur comment faire : https://ssm-agriculture.github.io/formation-git/#/changer-de-branche)
@@ -45,11 +45,16 @@ Vous devriez voir apparaître dans les programmes R, les modifications que vous 
 
 3.	Faire un git pull avec le bouton de RStudio pour récupérer le travail que les autres développeurs ont fusionné sur la branche master
 
+Si vos collègues ont bien travaillé, vous devriez avoir ce message apparaître (sinon ce n'est pas grave, vous avez bien fait de suivre cette étape):  
+ 
+![image](https://github.com/SSM-Agriculture/formation-git/assets/13397519/5dff3439-ce6c-4b26-a448-820fdc497ec5)
+
+
 4.	Se positionner sur sa branche de travail personnelle, par exemple eric
 
 ![image](https://github.com/SSM-Agriculture/formation-git/assets/13397519/616dff15-2a6b-432e-8412-4ddb03948d01)
 
-5.	Mettre à jour la branche eric avec les dernières modifications poussées sur master
+5.	Mettre à jour la branche eric avec les dernières modifications poussées sur master (obligatoirement avec le terminal ici)
 
 ![image](https://github.com/SSM-Agriculture/formation-git/assets/13397519/6614c1d3-3bed-43b3-b215-99dd87b86a58)
 
