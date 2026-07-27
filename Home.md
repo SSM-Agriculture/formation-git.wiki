@@ -1,7 +1,7 @@
 Cette page présente quelques ressources complémentaires à la formation.
 
 - **Tutoriel de configuration de Cerise à Gitlab** (à effectuer une seule fois avant le début de la formation) : 
-[Tutoriel.-.Configuration.d.une.connexion.Cerise_Gitlab.pdf](https://github.com/user-attachments/files/30405999/Tutoriel.-.Configuration.d.une.connexion.Cerise_Gitlab.pdf)
+[Tutoriel-Configuration-dune-connexion-Cerise_Gitlab.pdf](https://github.com/user-attachments/files/30405999/Tutoriel.-.Configuration.d.une.connexion.Cerise_Gitlab.pdf)
 
 - **Tutoriel de mise à jour du token Gitlab** 
 [Tutoriel_MAJ_token_Gitlab.pdf](https://github.com/user-attachments/files/22923322/Tutoriel_MAJ_token_Gitlab.pdf)
